@@ -16,7 +16,7 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "pg": "8.23.1"
   },
   "devDependencies": {
